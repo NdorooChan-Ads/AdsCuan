@@ -1,0 +1,83 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Login</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: sans-serif;
+      background: linear-gradient(to bottom, #7b2ff7, #f107a3);
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+    }
+    .login-container {
+      background-color: #1a0033;
+      padding: 40px 30px;
+      border-radius: 20px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.3);
+      width: 90%;
+      max-width: 320px;
+      text-align: center;
+    }
+    .login-container h1 {
+      color: white;
+      margin-bottom: 30px;
+    }
+    input[type="text"], input[type="password"] {
+      width: 90%;
+      padding: 12px;
+      margin: 12px auto;
+      border: none;
+      border-radius: 25px;
+      background-color: #e070a3;
+      color: #fff;
+      font-size: 16px;
+      outline: none;
+      display: block;
+    }
+    input::placeholder {
+      color: #d3a4c4;
+    }
+    .link {
+      margin-top: 20px;
+      color: #fff;
+    }
+    .link a {
+      color: #ff8dd1;
+      text-decoration: none;
+    }
+    .button-circle {
+      margin: 20px auto;
+      width: 60px;
+      height: 60px;
+      background-color: #e070a3;
+      border-radius: 50%;
+    }
+    .footer-icons {
+      margin-top: 20px;
+    }
+    .footer-icons span {
+      font-size: 24px;
+      margin: 0 10px;
+    }
+  </style>
+</head>
+<body>
+  <div class="login-container">
+    <h1>Login</h1>
+    <input type="text" placeholder="Username" />
+    <input type="password" placeholder="Password" />
+    <div class="link">Haven't Account? <a href="#">Register</a></div>
+    <div class="button-circle"></div>
+    <div class="footer-icons">
+      <span>🎧</span>
+      <span>🎧</span>
+    </div>
+  </div>
+</body>
+</html>
